@@ -1,0 +1,25 @@
+{
+  "redirects": [
+    { "source": "/prayer", "destination": "/?s=pray", "permanent": false },
+    { "source": "/pray", "destination": "/?s=pray", "permanent": false },
+    { "source": "/services", "destination": "/?s=services", "permanent": false },
+    { "source": "/service", "destination": "/?s=services", "permanent": false },
+    { "source": "/times", "destination": "/?s=services", "permanent": false },
+    { "source": "/watch", "destination": "/?s=sermons", "permanent": false },
+    { "source": "/sermons", "destination": "/?s=sermons", "permanent": false },
+    { "source": "/livestream", "destination": "/?s=sermons", "permanent": false },
+    { "source": "/visit", "destination": "/?s=visit", "permanent": false },
+    { "source": "/location", "destination": "/?s=visit", "permanent": false },
+    { "source": "/directions", "destination": "/?s=visit", "permanent": false },
+    { "source": "/give", "destination": "/?s=give", "permanent": false },
+    { "source": "/giving", "destination": "/?s=give", "permanent": false },
+    { "source": "/books", "destination": "/?s=books", "permanent": false },
+    { "source": "/book", "destination": "/?s=books", "permanent": false },
+    { "source": "/about", "destination": "/?s=about", "permanent": false },
+    { "source": "/vision", "destination": "/?s=vision", "permanent": false },
+    { "source": "/faith", "destination": "/?s=faith", "permanent": false },
+    { "source": "/ministries", "destination": "/?s=ministries", "permanent": false },
+    { "source": "/leadership", "destination": "/?s=leadership", "permanent": false },
+    { "source": "/expect", "destination": "/?s=expect", "permanent": false }
+  ]
+}
